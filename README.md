@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou o Eric(ou Gabriel 🫡)! 👋
 
-<!--
-**ericLeal19/ericLeal19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas (TADS), com conhecimentos em infraestrutura e suporte de TI, redes e desenvolvimento de soluções. 
 
-Here are some ideas to get you started:
+## 🚀 O que eu tenho explorado
+* Configuração e gestão de servidores em ambientes Proxmox, VirtualBox e Ubuntu Server.
+* Implementação de serviços de rede (Apache, LDAP) e segurança (pfSense).
+* Estruturação de laboratórios e topologias de roteamento (Cisco Packet Tracer).
+* Documentação e inventário de ativos de rede (NetBox).
+* Desenvolvimento de projetos web, como a estruturação da plataforma *Compleal*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas
+* **Sistemas & Infraestrutura:** Linux, Proxmox, VirtualBox, pfSense.
+* **Redes & Serviços:** Apache, LDAP, Cisco Packet Tracer, NetBox.
+* **Outros interesses:** Estudos focados para concursos e desenvolvimento contínuo.
+
+## 📫 Como me encontrar
+* **Localização:** Boa Vista, Roraima
+* **LinkedIn:** https://www.linkedin.com/in/eric-gabriel-silva-leal-87b041389
+* **E-mail:** eric.gsleal13@gmail.com
+* **Whatsapp** 95 98413-9967
